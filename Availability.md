@@ -12,7 +12,6 @@ mojicaj
 eolculnamo2
 -----------
 * Mornings 9am-1:30pm/ 12:30am-2:30am Mon-Fri. (My times are in the central time zone)
-* Most weekends. This weekend I have drill and the following I’m set to work Saturday.
 
 Renestl
 -------
